@@ -18,6 +18,7 @@
   >
 </a>
 
+
 Аналитическое хранилище исторических данных собственного интернет-магазина на PostgreSQL 18. Полный цикл обработки данных: от исходных выгрузок Webasyst до аналитических витрин и интерактивного BI-дашборда.
 
 **Что реализовано:** SQL-пайплайн RAW → STAGING → MART, восстановление исторических SKU, финансовая сверка заказов, автоматизированные проверки качества данных, ABC/XYZ-сегментация ассортимента.
@@ -26,7 +27,11 @@
 
 **Инструменты:** PostgreSQL, SQL, Yandex DataLens, Git.
 
-[Открыть интерактивный дашборд](https://datalens.yandex/s5oqkmvrmwdeb?_share_link=public)
+
+- **DataLens:** [Открыть интерактивный дашборд](https://datalens.yandex/s5oqkmvrmwdeb?_share_link=public)
+- **Tableau:** [Открыть интерактивный дашборд](https://public.tableau.com/views/OlenenkaSalesAssortmentAnalytics/sheet1)
+
+
 
 ### [Прогноз продаж и моделирование закупок в Excel](https://github.com/Olyshon/sales-forecast-inventory-model)
 
