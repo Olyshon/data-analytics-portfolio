@@ -6,6 +6,28 @@
 
 ## Избранные проекты
 
+### [Olenenka DWH — хранилище данных и аналитика продаж](https://github.com/Olyshon/olenenka-dwh)
+
+<a href="https://datalens.yandex/s5oqkmvrmwdeb?_share_link=public">
+  <img
+    src="https://raw.githubusercontent.com/Olyshon/olenenka-dwh/main/docs/images/sales-dashboard.png"
+    alt="Olenenka DWH — дашборд продаж"
+    width="150"
+    align="left"
+    
+  >
+</a>
+
+Аналитическое хранилище исторических данных собственного интернет-магазина на PostgreSQL 18. Полный цикл обработки данных: от исходных выгрузок Webasyst до аналитических витрин и интерактивного BI-дашборда.
+
+**Что реализовано:** SQL-пайплайн RAW → STAGING → MART, восстановление исторических SKU, финансовая сверка заказов, автоматизированные проверки качества данных, ABC/XYZ-сегментация ассортимента.
+
+**Результат:** воспроизводимое хранилище с проверенной бизнес-логикой и двумя аналитическими вкладками — динамика продаж и анализ ассортимента.
+
+**Инструменты:** PostgreSQL, SQL, Yandex DataLens, Git.
+
+[Открыть интерактивный дашборд](https://datalens.yandex/s5oqkmvrmwdeb?_share_link=public)
+
 ### [Прогноз продаж и моделирование закупок в Excel](https://github.com/Olyshon/sales-forecast-inventory-model)
 
 <a href="https://github.com/Olyshon/sales-forecast-inventory-model">
@@ -48,7 +70,7 @@
 
 **Особенности:** AI-assisted development, формулирование требований, проверка пользовательских сценариев, контроль логики работы приложения.
 
-**Технологии:** React, TypeScript, Supabase / PostgreSQL.
+**Инструменты:** React, TypeScript, Supabase / PostgreSQL.
 
 [Открыть приложение](https://go-tracker-olga.lovable.app/)
 
