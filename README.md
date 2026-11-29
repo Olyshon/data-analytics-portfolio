@@ -33,6 +33,24 @@
 
 
 
+<br clear="all">
+
+### [Mylo — продажи и маржинальность по каналам](https://github.com/Olyshon/mylo-tableau-sales-and-margin)
+
+<a href="https://github.com/Olyshon/mylo-tableau-sales-and-margin">
+  <img align="left" src="https://raw.githubusercontent.com/Olyshon/mylo-tableau-sales-and-margin/main/sales-and-channels.png" alt="Mylo — дашборд продаж и сравнения каналов" width="150">
+</a>
+
+Интерактивный дашборд для анализа динамики продаж, среднего чека и маржинальности интернет-магазина по каналам.
+
+**Что реализовано:** переключатель показателей, фильтр каналов, анализ вклада каналов в изменение числа заказов и сравнение валовой прибыли и маржи с учётом полноты себестоимости.
+
+**Инструменты:** Tableau Public, Excel, Power Query.
+
+- **Tableau:** [Открыть интерактивный дашборд](https://public.tableau.com/views/Mylo-/2021-2023)
+
+<br clear="all">
+
 ### [Прогноз продаж и моделирование закупок в Excel](https://github.com/Olyshon/sales-forecast-inventory-model)
 
 <a href="https://github.com/Olyshon/sales-forecast-inventory-model">
